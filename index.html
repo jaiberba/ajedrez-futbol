@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://*.firebaseio.com wss://*.firebaseio.com https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://content-firebaseappcheck.googleapis.com https://firebaseappcheck.googleapis.com https://www.google.com/recaptcha/; frame-src https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta name="description" content="Mueve tus once fichas, pasa, roba y tira a puerta con un dado. Juega contra la máquina o contra un amigo con un código.">
-<link rel="icon" href="icono.svg" type="image/svg+xml"><link rel="stylesheet" href="estilo.css?v=9d15e4ff49">
+<link rel="icon" href="icono.svg" type="image/svg+xml"><link rel="stylesheet" href="estilo.css?v=e86664d4da">
 <title>Ajedrez de fútbol</title>
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0a1613">
 </head><body>
@@ -40,7 +40,7 @@
 <table class="mov"><thead><tr><th>Puesto</th><th>Delante</th><th>Detrás</th><th>Lado</th><th>Diag.</th></tr></thead><tbody id="rules"></tbody></table>
 <div class="row"><button id="reset">Volver a tus movimientos</button></div></section>
 <section class="caja" data-p="normas" hidden><h2>Normas en juego</h2><ul id="live"></ul>
-<label for="notes">Normas por añadir</label><textarea id="notes" placeholder="Por ejemplo: cuándo acaba el partido"></textarea>
+<label for="notes">Normas por añadir</label><textarea id="notes" placeholder="Por ejemplo: saques de banda"></textarea>
 <div class="row"><button id="copy">Copiar normas</button></div></section>
 </div></main>
 <div id="guia" role="dialog" aria-modal="true" aria-labelledby="gt" hidden><div class="gcar"><svg id="ge" viewBox="-1 -10 72 51" aria-hidden="true"></svg>
@@ -48,6 +48,7 @@
 <div class="gbo"><button id="ga">Atrás</button><button id="gsig">Siguiente</button></div>
 <div class="gpie"><label class="c"><input type="checkbox" id="gno">No volver a mostrar</label><button id="gx0">Saltar</button></div></div></div></div>
 
+<div id="fin" role="dialog" aria-modal="true" aria-labelledby="ft" hidden><div class="gcar"><p class="fk">Final del partido</p><h2 id="ft"></h2><div class="fm"><span id="fn0"></span><b id="fs"></b><span id="fn1"></span></div><p id="fd"></p><button id="fo">Jugar otra</button><button id="fv">Ver el campo</button></div></div>
 <div id="red" role="dialog" aria-modal="true" aria-labelledby="rt" hidden><div class="gcar"><div class="gtx"><h2 id="rt">Jugar online</h2>
 <section id="r1"><p>Uno crea la partida y le pasa el código al otro.</p><button class="gr" id="rcrea">Crear partida</button>
 <form id="rform"><label>¿Te han pasado un código?<input id="rcod" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABC234"></label><button>Unirme</button></form></section>
@@ -59,5 +60,5 @@
 <div class="conf" id="conf"></div><div id="flash"></div></div>
 <footer class="aviso-pie"><a href="privacidad.html">Privacidad</a></footer>
 <noscript>Para jugar necesitas activar JavaScript.</noscript>
-<script src="config.js?v=088a882b72"></script><script src="juego.js?v=41a9305877"></script>
+<script src="config.js?v=088a882b72"></script><script src="juego.js?v=890a030c5e"></script>
 </body></html>
