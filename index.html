@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://*.firebaseio.com wss://*.firebaseio.com https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://content-firebaseappcheck.googleapis.com https://firebaseappcheck.googleapis.com https://www.google.com/recaptcha/; frame-src https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta name="description" content="Mueve tus once fichas, pasa, roba y elige dónde tirar a puerta. Juega contra la máquina o contra un amigo con un código.">
-<link rel="icon" href="icono.svg" type="image/svg+xml"><link rel="stylesheet" href="estilo.css?v=fad1fa43a5">
+<link rel="icon" href="icono.svg" type="image/svg+xml"><link rel="stylesheet" href="estilo.css?v=bf21c8c887">
 <title>Ajedrez de fútbol</title>
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0a1613">
 </head><body>
@@ -38,7 +38,8 @@
 <div class="f"><label>Rival<select id="bot"><option value="2">Tú (X) contra la máquina</option><option value="1">Tú (O) contra la máquina</option><option value="0">Dos personas</option><option value="3">Máquina contra máquina</option></select></label><label>Nivel de la máquina<select id="level"><option value="1">Fácil</option><option value="2">Normal</option></select></label>
 <label>Segundos por turno<select id="time"><option>10</option><option>15</option><option>20</option><option>30</option><option>45</option><option>60</option></select></label><label>Fichas por turno<select id="max"><option>3</option><option>4</option><option>5</option><option>6</option><option value="11">Todas</option></select></label>
 <label>Dibujo de X<select id="f0"></select></label><label>Dibujo de O<select id="f1"></select></label></div>
-<div><label class="c"><input type="checkbox" id="turns">Turnos con tiempo (empieza X)</label><label class="c"><input type="checkbox" id="roles">Ver el puesto en vez del número</label></div></section>
+<div><label class="c"><input type="checkbox" id="turns">Turnos con tiempo (empieza X)</label></div></section>
+<section class="caja" data-p="partida"><h2>Jugar con</h2><div class="modos" id="aspecto"></div><label class="c"><input type="checkbox" id="roles">Ver el puesto en vez del número</label></section>
 <section class="caja" data-p="puestos" hidden><h2>Movimientos por puesto</h2><p class="n">Casillas máximas en cada dirección. Cámbialas y se aplican al momento.</p>
 <table class="mov"><thead><tr><th>Puesto</th><th>Delante</th><th>Detrás</th><th>Lado</th><th>Diag.</th></tr></thead><tbody id="rules"></tbody></table>
 <div class="row"><button id="reset">Volver a tus movimientos</button></div></section>
@@ -63,5 +64,5 @@
 <div class="conf" id="conf"></div><div id="flash"></div></div>
 <footer class="aviso-pie"><a href="privacidad.html">Privacidad</a></footer>
 <noscript>Para jugar necesitas activar JavaScript.</noscript>
-<script src="config.js?v=088a882b72"></script><script src="juego.js?v=ed59be5f85"></script>
+<script src="config.js?v=088a882b72"></script><script src="juego.js?v=47d8ad118c"></script>
 </body></html>
