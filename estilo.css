@@ -99,9 +99,9 @@ p.n{margin:0;font-size:15px;color:var(--mut)}#live{margin:0;padding-left:1.1em;d
 .rayos{position:absolute;left:50%;top:38%;width:220vmax;height:220vmax;margin:-110vmax;background:repeating-conic-gradient(var(--c) 0 9deg,transparent 9deg 18deg);opacity:0;border-radius:50%;pointer-events:none}.gana .rayos{opacity:.2;animation:gira 14s linear infinite}@keyframes gira{to{transform:rotate(1turn)}}
 #flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
 .pie{position:relative;display:grid;justify-items:center;gap:9px;padding:12px 16px 0;width:min(100%,560px);text-align:center}.pie p{margin:0;font-weight:650}#rs{font-size:46px;min-height:50px}
-.dado{display:grid;justify-items:center;gap:16px}.tiro{width:74px;height:74px;perspective:520px}.incl{width:100%;height:100%;transform-style:preserve-3d;transform:rotateX(-16deg) rotateY(20deg)}
-.cubo{position:relative;width:100%;height:100%;transform-style:preserve-3d}.cubo svg{position:absolute;inset:0;width:100%;height:100%;backface-visibility:hidden}
-.faces{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;width:min(100%,400px)}.faces b{display:grid;justify-items:center;gap:4px;font-size:13px;line-height:1;padding:6px 2px 7px;border-radius:13px;color:var(--mut);font-weight:700;transition:transform .25s cubic-bezier(.2,1.8,.4,1)}.faces svg{width:38px;height:38px}.faces .gol{color:var(--z);font-weight:850}.faces .now{background:#ffffff24;box-shadow:0 0 0 3px #fff;transform:scale(1.14)}
+.hu{cursor:pointer;outline:none}.hu .to{fill:transparent}.hu .ma{fill:#ffffff26;stroke:#fff;stroke-width:1.6;stroke-dasharray:5 3;animation:late .8s ease-in-out infinite alternate}.hu circle{fill:none;stroke:#fff;stroke-width:1.6}.hu .pu{fill:#fff;stroke:none}@keyframes late{to{fill:#ffffff4d}}
+.hu:hover .ma,.hu:focus-visible .ma{fill:#ff8a3dd9;stroke-dasharray:none;animation:none}
+#rq{margin:0;font-size:clamp(24px,6.5vw,32px);font-weight:900;line-height:1.05;min-height:1.05em}#tb{width:min(100%,320px);height:8px;border-radius:9px;background:#ffffff2b;overflow:hidden}#tb i{display:block;height:100%;width:100%;background:var(--na);border-radius:9px}#rz{pointer-events:none}.pie{min-height:212px;align-content:start}
 #rgo{min-height:54px;font-size:18px;padding-inline:34px;background:linear-gradient(#ffa866,#ff7c26);color:var(--sna);box-shadow:inset 0 1.5px #ffffff80,0 4px #a8430a,0 12px 24px #ff7a2145}
 .conf{position:absolute;inset:0;pointer-events:none}.conf i{position:absolute;left:50%;top:44%;width:9px;height:15px;border-radius:2px;opacity:0}
 
